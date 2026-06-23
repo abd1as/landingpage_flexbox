@@ -1,0 +1,42 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Roboto', sans-serif;
+    color: white;
+}
+
+.banner-content button {
+    padding: 4px;
+    color: white;
+    background-color: #3882F6;
+    border-radius: 6px;
+    border: none;
+}
+.header {
+    display: flex;
+    justify-content:  space-between;
+    background: #1F2937;
+    padding: 30px 20px;
+}
+.logo {
+    font-size: 24px;
+
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+.banner {
+    display: flex;
+    background: #1F2937;
+    flex: 1;
+    
+}
+.hero {
+    width: 400px;
+    height: auto;
+}
+
