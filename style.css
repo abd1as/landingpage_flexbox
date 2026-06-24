@@ -3,40 +3,166 @@
     padding: 0;
     box-sizing: border-box;
 }
+
 body {
     font-family: 'Roboto', sans-serif;
     color: white;
 }
 
+.header {
+    display: flex;
+    justify-content:  space-between;
+    background: #1F2937;
+    padding: 15px 120px;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.header-links{
+    display: flex;
+    gap: 32px;
+    
+}
+
+.header-links a {
+    text-decoration: none;
+    color: gray;
+}
+
+.banner {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    
+    flex: 1;
+
+    
+    padding: 90px 120px;
+    
+    height: 600px;
+
+    background-image: url(../images/banner-image.png);
+    background-size: 100%;
+}
+.banner-content{
+    background-color: #1F2937;
+    padding: 45px 60px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border: white;
+    border-radius: 16px;
+
+    max-width: 400px;
+    height: auto;
+}
+.banner-content a{
+    text-decoration: none;
+    color: white;
+}
+.banner-content p{
+    margin-bottom: 10px;
+    
+}
 .banner-content button {
-    padding: 4px;
+    padding: 5px 25px;
     color: white;
     background-color: #3882F6;
     border-radius: 6px;
     border: none;
 }
-.header {
-    display: flex;
-    justify-content:  space-between;
-    background: #1F2937;
-    padding: 30px 20px;
-}
-.logo {
-    font-size: 24px;
-
-}
-a{
-    text-decoration: none;
-    color: white;
-}
-.banner {
-    display: flex;
-    background: #1F2937;
-    flex: 1;
-    
-}
 .hero {
-    width: 400px;
+    width: 50%;
     height: auto;
 }
 
+.info-section h1{
+    color: #1F2937;
+    font-size: 36px;
+    font-weight: 900px;
+    text-align: center;
+    padding: 30px;
+}
+
+.info {
+    display: flex;
+    color: #1F2937;
+    padding: 20px 120px;
+    text-align: center;
+}
+
+.item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.fruit {
+    width: 160px;
+    height: auto;
+    border: 5px solid #3882F6;
+    border-radius: 12px;
+}
+
+.testimonial {
+    background-color: #E5E7EB;
+    padding: 150px 300px;
+}
+
+.testimony {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+}
+
+.quoter {
+    display: flex;
+    font-weight: 700;
+    color:black;
+    justify-content: end;
+}
+
+.call-to-action {
+    background-color: #3882F6;
+    margin: 80px 180px;
+    padding: 30px 60px;
+    border-radius: 8px;
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.left {
+    display: flex;
+    flex-direction: column;
+
+}
+
+.right button{
+    background-color: #3882F6;
+    padding: 5px 25px;
+    border: 3px solid white;
+    border-radius: 8px;
+}
+
+.right button a {
+    text-decoration: none;
+    color: white;
+}
+
+.footer {
+    background-color: #1F2937;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    line-height: 100px;
+}
